@@ -1,0 +1,5 @@
+sudo pkill -f "gunicorn"
+sudo pkill -f "bench start"
+sudo pkill -f "python.*frappe"
+sudo pkill -f redis-server
+sudo systemctl stop redis-server
